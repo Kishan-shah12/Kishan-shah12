@@ -467,69 +467,11 @@ graph TB
 ```
 
 ```html
-<svg width="100%" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Animated moving particles -->
-  <defs>
-    <style>
-      @keyframes float {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-20px); }
-      }
-      @keyframes spin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-      @keyframes pulse {
-        0%, 100% { opacity: 1; r: 5px; }
-        50% { opacity: 0.5; r: 8px; }
-      }
-      .particle { animation: float 3s infinite; }
-      .spinner { animation: spin 4s linear infinite; }
-      .glow { animation: pulse 2s infinite; }
-    </style>
-  </defs>
-  
-  <!-- Animated circles -->
-  <circle cx="100" cy="100" r="5" fill="#ff6b6b" class="glow"/>
-  <circle cx="200" cy="100" r="5" fill="#4ecdc4" class="particle"/>
-  <circle cx="300" cy="100" r="5" fill="#45b7d1" class="glow" style="animation-delay: 0.5s;"/>
-  <circle cx="400" cy="100" r="5" fill="#a29bfe" class="particle" style="animation-delay: 1s;"/>
-  <circle cx="500" cy="100" r="5" fill="#ffd93d" class="glow" style="animation-delay: 0.3s;"/>
-  <circle cx="600" cy="100" r="5" fill="#6bcf7f" class="particle" style="animation-delay: 0.7s;"/>
-  <circle cx="700" cy="100" r="5" fill="#fd79a8" class="glow" style="animation-delay: 1.2s;"/>
-  
-  <!-- Connecting lines with animation -->
-  <line x1="100" y1="100" x2="200" y2="100" stroke="#ff6b6b" stroke-width="2" opacity="0.3"/>
-  <line x1="200" y1="100" x2="300" y2="100" stroke="#4ecdc4" stroke-width="2" opacity="0.3"/>
-  <line x1="300" y1="100" x2="400" y2="100" stroke="#45b7d1" stroke-width="2" opacity="0.3"/>
-  <line x1="400" y1="100" x2="500" y2="100" stroke="#a29bfe" stroke-width="2" opacity="0.3"/>
-  <line x1="500" y1="100" x2="600" y2="100" stroke="#ffd93d" stroke-width="2" opacity="0.3"/>
-  <line x1="600" y1="100" x2="700" y2="100" stroke="#6bcf7f" stroke-width="2" opacity="0.3"/>
-  
-  <!-- Labels -->
-  <text x="100" y="140" text-anchor="middle" font-size="12" fill="#333">Java</text>
-  <text x="200" y="140" text-anchor="middle" font-size="12" fill="#333">DSA</text>
-  <text x="300" y="140" text-anchor="middle" font-size="12" fill="#333">Algorithms</text>
-  <text x="400" y="140" text-anchor="middle" font-size="12" fill="#333">Patterns</text>
-  <text x="500" y="140" text-anchor="middle" font-size="12" fill="#333">Web</text>
-  <text x="600" y="140" text-anchor="middle" font-size="12" fill="#333">Full Stack</text>
-  <text x="700" y="140" text-anchor="middle" font-size="12" fill="#333">Projects</text>
-</svg>
-```
 
----
+```
 
 ## 🎮 Developer in Action - Live Animation
 
-<svg width="100%" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 10px;">
-  <defs>
-    <style>
-      @keyframes typing { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-      @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-15px); } }
-      @keyframes glow { 0%, 100% { filter: drop-shadow(0 0 5px rgba(255, 107, 107, 0.5)); } 50% { filter: drop-shadow(0 0 15px rgba(255, 107, 107, 1)); } }
-      @keyframes slide { 0% { transform: translateX(-20px); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateX(20px); opacity: 0; } }
-      @keyframes pulse { 0%, 100% { r: 6; } 50% { r: 10; } }
-      @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
       
       .cursor { animation: typing 0.8s infinite; }
       .floater { animation: float 3s ease-in-out infinite; }
