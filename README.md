@@ -32,7 +32,7 @@
 
 I'm a software developer from **India** with a strong foundation in **Java**, **Object-Oriented Design**, **Data Structures & Algorithms**, and **Full-Stack Web Development**. I focus on writing clean, maintainable code and designing systems that solve real-world problems efficiently.
 
-- 🎯 **Core Focus**: Java, DSA, Design Patterns (SOLID), Full-Stack Web Development & DBMS
+- 🎯 **Core Focus**: Java, Spring Boot, FastAPI, REST APIs, DSA, Design Patterns (SOLID) & Full-Stack Development
 - 🌱 **Currently Exploring**: System Design, Cloud Computing (Google Cloud & Firebase), and Scalable Architectures
 - 💡 **Engineering Mindset**: Strong emphasis on time/space complexity optimization, modular design, and clean code
 - 🤝 **Open To**: Software Engineering roles, open-source collaborations, and technical discussions
@@ -44,10 +44,17 @@ I'm a software developer from **India** with a strong foundation in **Java**, **
 **Languages**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+**Backend & APIs**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 
 **Frontend & Web**
 
@@ -57,6 +64,7 @@ I'm a software developer from **India** with a strong foundation in **Java**, **
 
 **Databases, Cloud & Tools**
 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
