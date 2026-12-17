@@ -79,10 +79,12 @@ I'm a software developer from **India** with a strong foundation in **Java**, **
 
 | Project | Highlights & Impact | Tech Stack |
 | :--- | :--- | :--- |
-| **🏥 Hospital Management System** | End-to-end application managing patient records, doctor scheduling, billing, authentication, and inventory tracking, enhanced with a web interface. | `Java` · `Web UI` · `File Storage` |
-| **🏗️ Design Patterns in Action** | Practical implementations of **Creational** (Singleton, Factory, Prototype), **Structural** (Decorator, Facade, Adapter), and **Behavioral** (Observer, Iterator, Strategy) patterns, including a Library Management GUI. | `Java` · `OOP` · `Swing GUI` |
-| **⚡ Algorithms & DSA Suite** | Optimized solutions across **Graph Theory** (Dijkstra, Floyd-Warshall, Bellman-Ford, Topological Sort, Max Flow), **Dynamic Programming** (LCS, Matrix Chain Multiplication, Job Scheduling), and **Sorting / Greedy** algorithms. | `Java` · `Algorithms` · `Complexity Analysis` |
-| **🖥️ OS Scheduling & Simulators** | Implementations of core operating system concepts including **FCFS**, **Priority Scheduling**, and a **Vi Editor Simulator**. | `Java` / `C` · `OS Concepts` |
+| **🛡️ [Personal-Data-Leak-Detector](https://github.com/Kishan-shah12/Personal-Data-Leak-Detector)** | Dual-engine cybersecurity matrix for sensitive data leak detection (API keys, PII, Luhn-verified cards) and in-memory malware & steganography quarantine (CVE-2021-42574, zero-width chars, disguised binaries) with a 3D Three.js WebGL HUD. | `Cybersecurity` · `Three.js` · `HTML/JS` |
+| **🚨 [FraudFlare-AI](https://github.com/Kishan-shah12/FraudFlare-AI)** | AI-powered digital scam detection and prevention platform that exposes suspicious messages, links, fake offers, and social-engineering tactics in plain language. | `Python` · `AI` · `Security` |
+| **💊 [Med-Shield](https://github.com/Kishan-shah12/Med-Shield)** | Supply intelligence platform designed to prevent essential medicine stockouts and expiry waste before they happen. | `TypeScript` · `Full-Stack` · `Analytics` |
+| **🚜 [Krishi-Sadhan](https://github.com/Kishan-shah12/Krishi-Sadhan)** | Peer-to-peer agricultural equipment aggregation platform solving seasonal machinery idle time with real-time bookings, geolocation proximity search, multilingual support, and live chat. | `JavaScript` · `Geolocation` · `Real-Time` |
+| **🆘 [RESQ-GRID](https://github.com/Kishan-shah12/RESQ-GRID)** | Rescue coordination and missing-person assistance platform that organizes incident information, prioritizes urgent cases, and streamlines response-team coordination. | `JavaScript` · `Web App` · `Coordination` |
+| **🎨 [citrus-season-3d-gallery](https://github.com/Kishan-shah12/citrus-season-3d-gallery)** | First-person 3D curved gallery passage and art print eCommerce experience. | `TypeScript` · `React 19` · `Three.js` · `Vite` |
 
 ---
 
